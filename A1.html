@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+</head>
+<body>
+    <p id="demo"></p>
+    <p id="pop1"></p>
+    <p id="pop2"></p>
+    <script>
+
+        var fruits = ['Jackfruit','Mango','Watermelon','Melon']
+
+        document.getElementById("demo").innerHTML = fruits.join(" - ")
+        
+        document.getElementById("pop1").innerHTML = fruits
+
+        fruits.pop()
+        document.getElementById("pop2").innerHTML = fruits.join(" and ")
+    </script>
+</body>
+</html>
